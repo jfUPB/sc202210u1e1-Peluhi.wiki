@@ -15,8 +15,6 @@ D;JEQ
 
 
 
-
-
 (NEGRO)     
 //    for (i=0,i<n;i++){
 //    arr[i]=-1
@@ -50,7 +48,7 @@ D=M
 @i
 A=D+M
 M=-1        //RAM[arr+1]=-1
-//
+
 @i
 M=M+1       //i++
 @LOOP1
@@ -79,32 +77,36 @@ D;JEQ
 @16384
 D=A
 @arr
-M=D
+M=D    //arr=16384
 //inicializo arr en 16384
+
 @8192
 D=A
 @n
-M=D
+M=D    //n=8192
 //inicializo n en 8192
+
 @i
-M=0
+M=0     //i=0
 //inicializo i en 0
+
+
 (LOOP2)
 @i
 D=M
 @n
 D=D-M
 @TECLAF
-D;JEQ
-//
+D;JEQ      //if (n==0) goto TECLAF
+
 @arr
 D=M
 @i
 A=D+M
-M=0
-//
+M=0        //RAM[arr+1]=0
+
 @i
 M=M+1
 @LOOP2
-0;JMP
+0;JMP       //i++
   
