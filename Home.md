@@ -3,6 +3,10 @@ Welcome to the sc202210u1e1-Peluhi wiki!
 
 
 (TECLAF)
+//number1=int.Parse(Console.ReadLine());
+//if (number1=70) gotto NEGRO
+//else
+//goto TECLAF
 @KBD
 D=M
 @70
@@ -10,7 +14,7 @@ D=D-A
 @NEGRO
 D;JEQ
 @TECLAF
-0;JMP       
+0;JMP        
 
 
 
@@ -57,6 +61,10 @@ M=M+1       //i++
 
 
 (TECLAC)
+//number1=int.Parse(Console.ReadLine());
+//if (number1=67) gotto NEGRO
+//else
+//goto TECLAC
 @KBD
 D=M
 @67
@@ -64,7 +72,7 @@ D=D-A
 @BLANCO
 D;JEQ
 @TECLAC
-0;JMP
+0;JMP  
 
 
 
